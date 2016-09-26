@@ -8,3 +8,5 @@ ER-model: https://drive.google.com/file/d/0B_0rWd8xg78MZWNoUWwtTWlXSEU/view?usp=
 ER-model v.2: https://drive.google.com/file/d/0B_0rWd8xg78MbG9talEtT3dxWW8/view?usp=sharing
 
 Infrastructure: https://drive.google.com/file/d/0B_0rWd8xg78MQU5QRU04aG1JSk0/view?usp=sharing
+
+Flaskapp tutorial: https://code.tutsplus.com/tutorials/creating-a-web-app-from-scratch-using-python-flask-and-mysql--cms-22972
